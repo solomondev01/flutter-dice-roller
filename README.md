@@ -1,6 +1,6 @@
 # 🎲 Flutter Dice Roller
 
-A simple dice roller app built with Flutter. Tap the button to roll the dice and get a random number from 1 to 6.
+My first ever App.I built a simple dice roller app with Flutter. Tap the button to roll the dice and get a random number from 1 to 6.
 
 <img width="300" alt="Dice roller app screenshot" src="https://github.com/user-attachments/assets/4da0276e-6d26-4db9-bcba-971dac2a070a" />
 
