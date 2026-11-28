@@ -1,17 +1,29 @@
-# first_app
+# 🎲 Flutter Dice Roller
 
-A new Flutter project.
+A simple dice roller app built with Flutter. Tap the button to roll the dice and get a random number from 1 to 6.
 
-## Getting Started
+## Features
+- Roll the dice with a single tap
+- Random number generation
+- Clean, simple UI
 
-This project is a starting point for a Flutter application.
+## Built With
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+```bash
+git clone https://github.com/solomondev01/flutter-dice-roller.git
+cd flutter-dice-roller
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## What I Learned
+- Building UIs with widgets
+- Using StatefulWidget and setState to update the screen
+- Adding image assets to a Flutter project
+- Generating random numbers in Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+Part of my 30-day Flutter journey 🚀 — follow along on X: [@solomondev01](https://x.com/solomondev01)
